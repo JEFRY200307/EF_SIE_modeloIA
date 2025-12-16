@@ -1,0 +1,88 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb_checkpoints
+
+# PyCharm
+.idea/
+
+# VSCode
+.vscode/
+*.code-workspace
+
+# Datos sensibles (NO versionar datos de producción)
+data/raw/
+data/processed/
+*.csv
+*.xlsx
+*.xls
+!data/datos_transaccionales_iot.csv
+!data/MAESTRO_*.xlsx
+
+# Modelos entrenados (archivos grandes)
+models/*.pkl
+models/*.h5
+models/*.pt
+models/*.pth
+!models/.gitkeep
+
+# Logs
+*.log
+logs/
+*.out
+
+# Reportes generados
+reports/*.html
+reports/*.pdf
+reports/figures/*.png
+reports/figures/*.jpg
+!reports/.gitkeep
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporal
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# MLflow
+mlruns/
+mlflow/
+
+# Environment variables
+.env
+.env.local
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
